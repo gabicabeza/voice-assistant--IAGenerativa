@@ -15,7 +15,7 @@ O resultado é um mini assistente virtual capaz de ouvir, interpretar e responde
 
 ---
 
-## 🏗️ Arquitetura do Projeto
+## Arquitetura do Projeto
 
 Fluxo da aplicação:
 
@@ -25,7 +25,7 @@ Usuário → Gravação de Áudio → Whisper (Speech-to-Text)
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 - Python
 - Google Colab
@@ -37,7 +37,7 @@ Usuário → Gravação de Áudio → Whisper (Speech-to-Text)
 
 ---
 
-## 🎤 1. Gravação de Áudio
+## 1. Gravação de Áudio
 
 A gravação é feita utilizando Python e JavaScript dentro do Google Colab através da MediaStream Recording API.
 
